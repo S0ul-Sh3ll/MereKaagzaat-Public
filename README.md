@@ -15,6 +15,8 @@ Aadhaar, PAN, marksheets, the car's RC and PUC, Papa's prescriptions, salary sli
 ![Price](https://img.shields.io/badge/price-free-22834a)
 ![Made with Jetpack Compose](https://img.shields.io/badge/made_with-Jetpack_Compose-4285f4?logo=jetpackcompose&logoColor=white)
 
+<a href="https://play.google.com/store/apps/details?id=com.s0ulsh3ll.merekaagzaat"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="80"></a>
+
 <img src="docs/screenshots/home.png" width="23%" alt="Home: the whole family's papers">&nbsp;
 <img src="docs/screenshots/export.png" width="23%" alt="Exact size for a form: SSC photo at 41.7 KB">&nbsp;
 <img src="docs/screenshots/editor.png" width="23%" alt="White background and name under the photo">&nbsp;
@@ -71,7 +73,7 @@ Aadhaar, PAN, marksheets, the car's RC and PUC, Papa's prescriptions, salary sli
 
 ## Get it
 
-Coming soon on Google Play.
+<a href="https://play.google.com/store/apps/details?id=com.s0ulsh3ll.merekaagzaat"><img alt="Get it on Google Play" src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" height="60"></a>
 
 ## Privacy
 
